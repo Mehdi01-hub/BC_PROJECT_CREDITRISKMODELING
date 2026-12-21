@@ -76,4 +76,4 @@ behaviour as-is. All transactions exist only in Remix VM and are not visible on 
 
 - Synthetic data and test ETH only.
 - Scope: decisions and records only; no loan funds are disbursed.
-- AI assistance (Claude, Anthropic) was used for drafting code and documentation; all logic was reviewed and tested by the author.
+- AI assistance (Claude) was used for drafting code and documentation.
