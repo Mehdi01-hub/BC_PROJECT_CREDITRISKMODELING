@@ -5,10 +5,6 @@ Each request ends in one of three outcomes: **Approved**, **Rejected**, or
 **Savings Required** (deposit 20% of the amount into the contract's savings vault, then reapply).
 Borrower data arrives through a mock oracle using the request / fulfill pattern.
 
-## Live demonstration
-
-Video (2–3 min): https://drive.google.com/file/d/1GsrOx7_K8K8AgmykNfyEQ0A5bk7rR1Mg/view?usp=sharing
-
 ## Report
 
 Full technical report: [`docs/CS509_Credit-Risk_Loan_Project_Report.pdf`](docs/CS509_Credit-Risk_Loan_Project_Report.pdf) (Word version alongside).
